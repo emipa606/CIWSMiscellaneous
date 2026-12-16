@@ -2,9 +2,9 @@
 <Defs>
   <RecipeDef>
     <defName>KouCaiLianxi</defName>
-    <label>练习口才</label>
-    <description>阅读书籍练习口才技能。</description>
-    <jobString>正在练习。</jobString>
+    <label>Practice Public Speaking</label>
+    <description>Read books to practice your public speaking skills.</description>
+    <jobString>Practicing.</jobString>
     <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
     <effectWorking>Cremate</effectWorking>
     <soundWorking>Recipe_Cremate</soundWorking>
@@ -36,9 +36,9 @@
   </RecipeDef>
   <RecipeDef>
     <defName>MakeYanJiangYuKouCai</defName>
-    <label>制作演讲与口才</label>
-    <description>制作演讲与口才。</description>
-    <jobString>正在制作。</jobString>
+    <label>Public Speaking and Communication Skills</label>
+    <description>Creating speeches and public speaking skills.</description>
+    <jobString>In progress.</jobString>
     <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
     <effectWorking>Smelt</effectWorking>
     <soundWorking>Recipe_Smelt</soundWorking>
@@ -74,9 +74,9 @@
   </RecipeDef>
   <RecipeDef>
     <defName>MakeSnowWhiteCoats</defName>
-    <label>制作白雪公主的新衣</label>
-    <description>白雪公主的新衣，只有集齐七个小矮人才能看见（雾），感谢lolidrop 的贴图支持。</description>
-    <jobString>制作白雪公主的新衣.</jobString>
+    <label>Crafting a New Dress for Snow White</label>
+    <description>Snow White’s New Dress—only visible when you collect all seven dwarfs (just kidding)—thanks to lolidrop for the texture support.</description>
+    <jobString>Create a new dress for Snow White.</jobString>
     <workAmount>4800</workAmount>
     <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
     <effectWorking>Tailor</effectWorking>

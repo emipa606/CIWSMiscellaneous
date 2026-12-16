@@ -67,8 +67,8 @@
   <!-- </ThingDef> -->
   <ThingDef ParentName="BenchBase">
     <defName>CIWSMirror</defName>
-    <label>落地镜</label>
-    <description>一个巨大的镜子，可以练习口才，感谢lolidrop的贴图支持。</description>
+    <label>Ground-mounted mirror</label>
+    <description>A giant mirror for practicing public speaking. Thanks to lolidrop for the texture support.</description>
     <thingClass>Building_WorkTable</thingClass>
     <graphicData>
       <texPath>Things/Building/Furniture/CIWSMirror/CIWSMirror</texPath>

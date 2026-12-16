@@ -2,7 +2,7 @@
 <Defs>
   <WorkGiverDef>
     <defName>DoBillsCookCIWS</defName>
-    <label>烹饪食物</label>
+    <label>Cooking Food</label>
     <giverClass>WorkGiver_DoBill</giverClass>
     <workType>Cooking</workType>
     <priorityInType>100</priorityInType>
@@ -10,7 +10,7 @@
       <li>ElectricStove_Auto</li>
     </fixedBillGiverDefs>
     <verb>cook</verb>
-    <gerund>烹饪于</gerund>
+    <gerund>Cooked at</gerund>
     <requiredCapacities>
       <li>Manipulation</li>
     </requiredCapacities>
@@ -18,7 +18,7 @@
   </WorkGiverDef>
   <WorkGiverDef>
     <defName>DoBillsKouCaiLianxi</defName>
-    <label>口才练习</label>
+    <label>Public Speaking Practice</label>
     <giverClass>WorkGiver_DoBill</giverClass>
     <workType>Warden</workType>
     <priorityInType>40</priorityInType>
@@ -26,7 +26,7 @@
       <li>CIWSMirror</li>
     </fixedBillGiverDefs>
     <verb>cremate</verb>
-    <gerund>练习于</gerund>
+    <gerund>Practice at</gerund>
     <requiredCapacities>
       <li>Manipulation</li>
     </requiredCapacities>

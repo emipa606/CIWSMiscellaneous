@@ -2,8 +2,8 @@
 <Defs>
   <ThingDef ParentName="MakeableDrugPillBase">
     <defName>SuperVaccine</defName>
-    <label>超级疫苗</label>
-    <description>超级疫苗，能在一年内预防肠道蠕虫，纤维纳米机械感染，感官纳米机械感染，流感，瘟疫，疟疾，昏睡病的发生。</description>
+    <label>Super Vaccine</label>
+    <description>Super Vaccine: Prevents intestinal worms, fiber nanomachine infections, sensory nanomachine infections, the flu, the plague, malaria, and sleeping sickness for one year.</description>
     <graphicData>
       <texPath>Things/Item/Drug/SuperVaccine</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -53,7 +53,7 @@
   <HediffDef>
     <defName>SuperVaccineHigh</defName>
     <hediffClass>HediffWithComps</hediffClass>
-    <label>超级疫苗</label>
+    <label>Super Vaccine</label>
     <defaultLabelColor>(1,0,0.5)</defaultLabelColor>
     <scenarioCanAdd>true</scenarioCanAdd>
     <maxSeverity>1.2</maxSeverity>

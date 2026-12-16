@@ -2,9 +2,9 @@
 <Defs>
   <ThingDef ParentName="BenchBase">
     <defName>ElectricStove_Auto</defName>
-    <label>自动电力炉灶</label>
+    <label>Automatic Electric Stove</label>
     <thingClass>Building_WorkTable_HeatPush</thingClass>
-    <description>自动电力炉灶，可以批量烹饪食物，也可以练习烹饪技能。</description>
+    <description>Automatic electric stove that allows you to cook food in bulk and practice your cooking skill.</description>
     <graphicData>
       <texPath>Things/Building/Production/TableStoveAuto</texPath>
       <graphicClass>Graphic_Multi</graphicClass>
@@ -76,8 +76,8 @@
   </ThingDef>
   <ThingDef ParentName="BedWithQualityBase">
     <defName>CIWSMedicalBed</defName>
-    <label>纳米修复舱</label>
-    <description>近防科技，利用纳米技术快速修复身体的损伤，甚至不需要包扎。</description>
+    <label>Nano-Repair Pod</label>
+    <description>Close-In Defense Technology: Utilizes nanotechnology to rapidly repair bodily injuries—no bandages required.</description>
     <graphicData>
       <texPath>Things/Building/Furniture/Bed/CIWSMedicalBed</texPath>
       <graphicClass>Graphic_Multi</graphicClass>

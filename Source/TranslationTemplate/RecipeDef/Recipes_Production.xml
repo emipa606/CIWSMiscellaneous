@@ -1,21 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
-  <!-- EN: 练习口才 -->
-  <KouCaiLianxi.label>练习口才</KouCaiLianxi.label>
-  <!-- EN: 阅读书籍练习口才技能。 -->
-  <KouCaiLianxi.description>阅读书籍练习口才技能。</KouCaiLianxi.description>
-  <!-- EN: 正在练习。 -->
-  <KouCaiLianxi.jobString>正在练习。</KouCaiLianxi.jobString>
-  <!-- EN: 制作白雪公主的新衣 -->
-  <MakeSnowWhiteCoats.label>制作白雪公主的新衣</MakeSnowWhiteCoats.label>
-  <!-- EN: 白雪公主的新衣，只有集齐七个小矮人才能看见（雾），感谢lolidrop 的贴图支持。 -->
-  <MakeSnowWhiteCoats.description>白雪公主的新衣，只有集齐七个小矮人才能看见（雾），感谢lolidrop 的贴图支持。</MakeSnowWhiteCoats.description>
-  <!-- EN: 制作白雪公主的新衣. -->
-  <MakeSnowWhiteCoats.jobString>制作白雪公主的新衣.</MakeSnowWhiteCoats.jobString>
-  <!-- EN: 制作演讲与口才 -->
-  <MakeYanJiangYuKouCai.label>制作演讲与口才</MakeYanJiangYuKouCai.label>
-  <!-- EN: 制作演讲与口才。 -->
-  <MakeYanJiangYuKouCai.description>制作演讲与口才。</MakeYanJiangYuKouCai.description>
-  <!-- EN: 正在制作。 -->
-  <MakeYanJiangYuKouCai.jobString>正在制作。</MakeYanJiangYuKouCai.jobString>
+  <!-- EN: Practice Public Speaking -->
+  <KouCaiLianxi.label>Practice Public Speaking</KouCaiLianxi.label>
+  <!-- EN: Read books to practice your public speaking skills. -->
+  <KouCaiLianxi.description>Read books to practice your public speaking skills.</KouCaiLianxi.description>
+  <!-- EN: Practicing. -->
+  <KouCaiLianxi.jobString>Practicing.</KouCaiLianxi.jobString>
+  <!-- EN: Crafting a New Dress for Snow White -->
+  <MakeSnowWhiteCoats.label>Crafting a New Dress for Snow White</MakeSnowWhiteCoats.label>
+  <!-- EN: Snow White’s New Dress—only visible when you collect all seven dwarfs (just kidding)—thanks to lolidrop for the texture support. -->
+  <MakeSnowWhiteCoats.description>Snow White’s New Dress—only visible when you collect all seven dwarfs (just kidding)—thanks to lolidrop for the texture support.</MakeSnowWhiteCoats.description>
+  <!-- EN: Create a new dress for Snow White. -->
+  <MakeSnowWhiteCoats.jobString>Create a new dress for Snow White.</MakeSnowWhiteCoats.jobString>
+  <!-- EN: Public Speaking and Communication Skills -->
+  <MakeYanJiangYuKouCai.label>Public Speaking and Communication Skills</MakeYanJiangYuKouCai.label>
+  <!-- EN: Creating speeches and public speaking skills. -->
+  <MakeYanJiangYuKouCai.description>Creating speeches and public speaking skills.</MakeYanJiangYuKouCai.description>
+  <!-- EN: In progress. -->
+  <MakeYanJiangYuKouCai.jobString>In progress.</MakeYanJiangYuKouCai.jobString>
 </LanguageData>

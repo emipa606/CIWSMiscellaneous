@@ -9,4 +9,6 @@
   <Morphine.ingestible.ingestCommandString>Prendre {0}</Morphine.ingestible.ingestCommandString>
   <!-- EN: Taking {0}. -->
   <Morphine.ingestible.ingestReportString>Prise {0}.</Morphine.ingestible.ingestReportString>
+  <!-- EN: Morphine -->
+  <!-- EN: Morphine. -->
 </LanguageData>

@@ -17,4 +17,12 @@
   <Apparel_PersonalShieldTypeD.label>护盾腰带(传说)</Apparel_PersonalShieldTypeD.label>
   <!-- EN: 一个单人用的传说级能量护盾装置。它会试图阻挡任何高速子弹或者远程能量攻击，但对近战攻击以及近身射击无效，同时也会阻止持有者进行远程射击。 -->
   <Apparel_PersonalShieldTypeD.description>一个单人用的传说级能量护盾装置。它会试图阻挡任何高速子弹或者远程能量攻击，但对近战攻击以及近身射击无效，同时也会阻止持有者进行远程射击。</Apparel_PersonalShieldTypeD.description>
+  <!-- EN: Shield Belt (Excellent) -->
+  <!-- EN: An excellent energy shield device for a single user. It attempts to block any high-speed projectiles or ranged energy attacks, but is ineffective against melee attacks and close-range shots, and also prevents the wearer from firing ranged shots. -->
+  <!-- EN: Shield Belt (Fine) -->
+  <!-- EN: A high-quality energy shield device for a single user. It attempts to block any high-speed projectiles or ranged energy attacks, but is ineffective against melee attacks and close-range shots, and also prevents the wearer from firing ranged shots. -->
+  <!-- EN: Shield Belt (Epic) -->
+  <!-- EN: An epic-tier energy shield device for a single user. It attempts to block any high-speed projectiles or ranged energy attacks, but is ineffective against melee attacks and close-range shots, and also prevents the wearer from firing ranged shots. -->
+  <!-- EN: Shield Belt (Legendary) -->
+  <!-- EN: A legendary-tier energy shield device for a single user. It attempts to block any high-speed projectiles or ranged energy attacks, but is ineffective against melee attacks and close-range shots, and also prevents the user from firing ranged shots. -->
 </LanguageData>

@@ -31,8 +31,8 @@
   </ThingDef>
   <ThingDef ParentName="ApparelBaseCIWS">
     <defName>Apparel_PersonalShieldTypeA</defName>
-    <label>护盾腰带(优秀)</label>
-    <description>一个单人用的优秀能量护盾装置。它会试图阻挡任何高速子弹或者远程能量攻击，但对近战攻击以及近身射击无效，同时也会阻止持有者进行远程射击。</description>
+    <label>Shield Belt (Excellent)</label>
+    <description>An excellent energy shield device for a single user. It attempts to block any high-speed projectiles or ranged energy attacks, but is ineffective against melee attacks and close-range shots, and also prevents the wearer from firing ranged shots.</description>
     <thingClass>CIWSMIS.CIWSShieldBelt</thingClass>
     <graphicData>
       <texPath>Things/Pawn/Humanlike/Apparel/ShieldBelt/ShieldBelt</texPath>
@@ -79,8 +79,8 @@
   </ThingDef>
   <ThingDef ParentName="ApparelBaseCIWS">
     <defName>Apparel_PersonalShieldTypeB</defName>
-    <label>护盾腰带(精良)</label>
-    <description>一个单人用的精良能量护盾装置。它会试图阻挡任何高速子弹或者远程能量攻击，但对近战攻击以及近身射击无效，同时也会阻止持有者进行远程射击。</description>
+    <label>Shield Belt (Fine)</label>
+    <description>A high-quality energy shield device for a single user. It attempts to block any high-speed projectiles or ranged energy attacks, but is ineffective against melee attacks and close-range shots, and also prevents the wearer from firing ranged shots.</description>
     <thingClass>CIWSMIS.CIWSShieldBelt</thingClass>
     <graphicData>
       <texPath>Things/Pawn/Humanlike/Apparel/ShieldBelt/ShieldBelt</texPath>
@@ -127,8 +127,8 @@
   </ThingDef>
   <ThingDef ParentName="ApparelBaseCIWS">
     <defName>Apparel_PersonalShieldTypeC</defName>
-    <label>护盾腰带(史诗)</label>
-    <description>一个单人用的史诗级能量护盾装置。它会试图阻挡任何高速子弹或者远程能量攻击，但对近战攻击以及近身射击无效，同时也会阻止持有者进行远程射击。</description>
+    <label>Shield Belt (Epic)</label>
+    <description>An epic-tier energy shield device for a single user. It attempts to block any high-speed projectiles or ranged energy attacks, but is ineffective against melee attacks and close-range shots, and also prevents the wearer from firing ranged shots.</description>
     <thingClass>CIWSMIS.CIWSShieldBelt</thingClass>
     <graphicData>
       <texPath>Things/Pawn/Humanlike/Apparel/ShieldBelt/ShieldBelt</texPath>
@@ -159,8 +159,8 @@
   </ThingDef>
   <ThingDef ParentName="ApparelBaseCIWS">
     <defName>Apparel_PersonalShieldTypeD</defName>
-    <label>护盾腰带(传说)</label>
-    <description>一个单人用的传说级能量护盾装置。它会试图阻挡任何高速子弹或者远程能量攻击，但对近战攻击以及近身射击无效，同时也会阻止持有者进行远程射击。</description>
+    <label>Shield Belt (Legendary)</label>
+    <description>A legendary-tier energy shield device for a single user. It attempts to block any high-speed projectiles or ranged energy attacks, but is ineffective against melee attacks and close-range shots, and also prevents the user from firing ranged shots.</description>
     <thingClass>CIWSMIS.CIWSShieldBelt</thingClass>
     <graphicData>
       <texPath>Things/Pawn/Humanlike/Apparel/ShieldBelt/ShieldBelt</texPath>

@@ -2,9 +2,9 @@
 <Defs>
   <ThingDef ParentName="BuildingBase">
     <defName>CampfireCIWS</defName>
-    <label>永不熄灭的篝火</label>
+    <label>The Never-Extinguishing Campfire</label>
     <thingClass>Building_WorkTable</thingClass>
-    <description>永不熄灭的火焰--只要有电。</description>
+    <description>A flame that never goes out—as long as there's power.</description>
     <category>Building</category>
     <graphicData>
       <texPath>Things/Building/Misc/Campfire</texPath>
@@ -75,7 +75,7 @@
   </ThingDef>
   <ThingDef ParentName="BuildingBase">
     <defName>HeaterCIWS</defName>
-    <label>军用加热器</label>
+    <label>Military Heater</label>
     <thingClass>Building_Heater</thingClass>
     <graphicData>
       <texPath>Things/Building/Misc/TempControl/Heater</texPath>
@@ -109,7 +109,7 @@
       <Flammability>1.0</Flammability>
     </statBases>
     <tickerType>Rare</tickerType>
-    <description>一个军方现役的加热器。可以自动开关以达到设定的目标温度。</description>
+    <description>A military-grade heater currently in service. It can automatically turn on and off to maintain a set target temperature.</description>
     <costList>
       <Steel>65</Steel>
       <ComponentIndustrial>1</ComponentIndustrial>
@@ -142,7 +142,7 @@
   </ThingDef>
   <ThingDef ParentName="BuildingBase">
     <defName>CoolerCIWS</defName>
-    <label>军用冷却器</label>
+    <label>Military Cooler</label>
     <thingClass>Building_Cooler</thingClass>
     <graphicData>
       <texPath>Things/Building/Misc/TempControl/Cooler</texPath>
@@ -169,7 +169,7 @@
       <Flammability>1.0</Flammability>
     </statBases>
     <tickerType>Rare</tickerType>
-    <description>一个军方现役的冷却器。排气口会排出大量热气。可以用来在夏天给房间降温，或创造一个冷冻库来储存食物。</description>
+    <description>A military-grade cooler currently in service. Its exhaust vent releases a large amount of hot air. It can be used to cool rooms in the summer or to create a freezer for storing food.</description>
     <costList>
       <Steel>90</Steel>
       <ComponentIndustrial>3</ComponentIndustrial>

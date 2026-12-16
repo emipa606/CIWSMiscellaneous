@@ -9,4 +9,8 @@
   <ElectricStove_Auto.label>自动电力炉灶</ElectricStove_Auto.label>
   <!-- EN: 自动电力炉灶，可以批量烹饪食物，也可以练习烹饪技能。 -->
   <ElectricStove_Auto.description>自动电力炉灶，可以批量烹饪食物，也可以练习烹饪技能。</ElectricStove_Auto.description>
+  <!-- EN: Nano-Repair Pod -->
+  <!-- EN: Close-In Defense Technology: Utilizes nanotechnology to rapidly repair bodily injuries—no bandages required. -->
+  <!-- EN: Automatic Electric Stove -->
+  <!-- EN: Automatic electric stove that allows you to cook food in bulk and practice your cooking skill. -->
 </LanguageData>

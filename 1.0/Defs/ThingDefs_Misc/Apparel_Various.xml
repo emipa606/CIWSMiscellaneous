@@ -46,8 +46,8 @@
   </ThingDef>
   <ThingDef ParentName="ApparelMakeableBaseCIWS">
     <defName>Apparel_SnowWhiteCoats</defName>
-    <description>白雪公主的新衣，只有集齐七个小矮人才能看见，感谢lolidrop 的贴图支持。</description>
-    <label>白雪公主的新衣</label>
+    <description>Snow White's new clothes, only a collection of seven dwarfs can be seen, thanks to lolidrop's photo support.</description>
+    <label>Snow White's new coat</label>
     <recipeMaker>
       <researchPrerequisite>ComplexClothing</researchPrerequisite>
     </recipeMaker>

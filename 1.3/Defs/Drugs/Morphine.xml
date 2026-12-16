@@ -2,8 +2,8 @@
 <Defs>
   <ThingDef ParentName="MakeableDrugPillBase">
     <defName>Morphine</defName>
-    <label>吗啡</label>
-    <description>吗啡。</description>
+    <label>Morphine</label>
+    <description>Morphine.</description>
     <graphicData>
       <texPath>Things/Item/Drug/SuperVaccine</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -53,8 +53,8 @@
   <HediffDef>
     <defName>MorphineHigh</defName>
     <hediffClass>HediffWithComps</hediffClass>
-    <label>吗啡</label>
-    <description>吗啡。</description>
+    <label>Morphine</label>
+    <description>Morphine.</description>
     <defaultLabelColor>(1,0,0.5)</defaultLabelColor>
     <scenarioCanAdd>true</scenarioCanAdd>
     <maxSeverity>1.2</maxSeverity>

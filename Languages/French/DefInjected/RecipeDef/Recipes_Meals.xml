@@ -43,4 +43,23 @@
   <CookZhiwudanbai.description>将植物中的蛋白质合成鸡肉。</CookZhiwudanbai.description>
   <!-- EN: 正在合成植物蛋白。 -->
   <CookZhiwudanbai.jobString>正在合成植物蛋白。</CookZhiwudanbai.jobString>
+  <!-- EN: Processing Bug Meat -->
+  <!-- EN: Process bug meat into chicken (flavor). -->
+  <!-- EN: Processing bug meat. -->
+  <!-- EN: Practice cooking -->
+  <!-- EN: Use two simple meal to practice cooking skills. -->
+  <!-- EN: practicing. -->
+  <!-- EN: Cook ten fine meal -->
+  <!-- EN: Cooks a somewhat complex meal from a combination of raw meat and raw plant ingredients. -->
+  <!-- EN: cooking pot. -->
+  <!-- EN: Cooking ten lavish meal -->
+  <!-- EN: Cooks a very complex meal from a combination of raw meat and raw plant ingredients. Much of the ingredients are wasted. -->
+  <!-- EN: Cooking ten pieces of simple meal -->
+  <!-- EN: Cooks a straightforward meal from one ingredient. -->
+  <!-- EN: Cooking ten packaged survival meal -->
+  <!-- EN: Cooks a packaged survival meal from a combination of raw meat and raw plant ingredients. Much of the ingredients are wasted. -->
+  <!-- EN: Press the food hard. -->
+  <!-- EN: Synthetic plant protein -->
+  <!-- EN: The protein in the plant is synthesized from chicken. -->
+  <!-- EN: processing. -->
 </LanguageData>

@@ -9,4 +9,8 @@
   <CIWSTransportPod.label>重型运输舱</CIWSTransportPod.label>
   <!-- EN: 重型运输舱，用于紧急情况下人员的返回。 -->
   <CIWSTransportPod.description>重型运输舱，用于紧急情况下人员的返回。</CIWSTransportPod.description>
+  <!-- EN: High-Power Drainage Pump -->
+  <!-- EN: High-power drainage pump. -->
+  <!-- EN: Heavy Transport Pod -->
+  <!-- EN: Heavy-duty transport pod for evacuating personnel in emergencies. -->
 </LanguageData>

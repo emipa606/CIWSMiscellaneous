@@ -62,8 +62,8 @@
 	</ThingDef> -->
   <ThingDef ParentName="BuildingBase">
     <defName>CIWSTransportPod</defName>
-    <label>重型运输舱</label>
-    <description>重型运输舱，用于紧急情况下人员的返回。</description>
+    <label>Heavy Transport Pod</label>
+    <description>Heavy-duty transport pod for evacuating personnel in emergencies.</description>
     <graphicData>
       <texPath>Things/Special/DropPod</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -109,8 +109,8 @@
   </ThingDef>
   <ThingDef ParentName="BuildingBase">
     <defName>CIWSMoisturePump</defName>
-    <label>大功率排水泵</label>
-    <description>大功率排水泵。</description>
+    <label>High-Power Drainage Pump</label>
+    <description>High-power drainage pump.</description>
     <graphicData>
       <texPath>Things/Building/Misc/MoisturePump</texPath>
       <graphicClass>Graphic_Single</graphicClass>

@@ -1,19 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
-  <!-- EN: 护盾腰带(优秀) -->
-  <Apparel_PersonalShieldTypeA.label>护盾腰带(优秀)</Apparel_PersonalShieldTypeA.label>
-  <!-- EN: 一个单人用的优秀能量护盾装置。它会试图阻挡任何高速子弹或者远程能量攻击，但对近战攻击以及近身射击无效，同时也会阻止持有者进行远程射击。 -->
-  <Apparel_PersonalShieldTypeA.description>一个单人用的优秀能量护盾装置。它会试图阻挡任何高速子弹或者远程能量攻击，但对近战攻击以及近身射击无效，同时也会阻止持有者进行远程射击。</Apparel_PersonalShieldTypeA.description>
-  <!-- EN: 护盾腰带(精良) -->
-  <Apparel_PersonalShieldTypeB.label>护盾腰带(精良)</Apparel_PersonalShieldTypeB.label>
-  <!-- EN: 一个单人用的精良能量护盾装置。它会试图阻挡任何高速子弹或者远程能量攻击，但对近战攻击以及近身射击无效，同时也会阻止持有者进行远程射击。 -->
-  <Apparel_PersonalShieldTypeB.description>一个单人用的精良能量护盾装置。它会试图阻挡任何高速子弹或者远程能量攻击，但对近战攻击以及近身射击无效，同时也会阻止持有者进行远程射击。</Apparel_PersonalShieldTypeB.description>
-  <!-- EN: 护盾腰带(史诗) -->
-  <Apparel_PersonalShieldTypeC.label>护盾腰带(史诗)</Apparel_PersonalShieldTypeC.label>
-  <!-- EN: 一个单人用的史诗级能量护盾装置。它会试图阻挡任何高速子弹或者远程能量攻击，但对近战攻击以及近身射击无效，同时也会阻止持有者进行远程射击。 -->
-  <Apparel_PersonalShieldTypeC.description>一个单人用的史诗级能量护盾装置。它会试图阻挡任何高速子弹或者远程能量攻击，但对近战攻击以及近身射击无效，同时也会阻止持有者进行远程射击。</Apparel_PersonalShieldTypeC.description>
-  <!-- EN: 护盾腰带(传说) -->
-  <Apparel_PersonalShieldTypeD.label>护盾腰带(传说)</Apparel_PersonalShieldTypeD.label>
-  <!-- EN: 一个单人用的传说级能量护盾装置。它会试图阻挡任何高速子弹或者远程能量攻击，但对近战攻击以及近身射击无效，同时也会阻止持有者进行远程射击。 -->
-  <Apparel_PersonalShieldTypeD.description>一个单人用的传说级能量护盾装置。它会试图阻挡任何高速子弹或者远程能量攻击，但对近战攻击以及近身射击无效，同时也会阻止持有者进行远程射击。</Apparel_PersonalShieldTypeD.description>
+  <!-- EN: Shield Belt (Excellent) -->
+  <Apparel_PersonalShieldTypeA.label>Shield Belt (Excellent)</Apparel_PersonalShieldTypeA.label>
+  <!-- EN: An excellent energy shield device for a single user. It attempts to block any high-speed projectiles or ranged energy attacks, but is ineffective against melee attacks and close-range shots, and also prevents the wearer from firing ranged shots. -->
+  <Apparel_PersonalShieldTypeA.description>An excellent energy shield device for a single user. It attempts to block any high-speed projectiles or ranged energy attacks, but is ineffective against melee attacks and close-range shots, and also prevents the wearer from firing ranged shots.</Apparel_PersonalShieldTypeA.description>
+  <!-- EN: Shield Belt (Fine) -->
+  <Apparel_PersonalShieldTypeB.label>Shield Belt (Fine)</Apparel_PersonalShieldTypeB.label>
+  <!-- EN: A high-quality energy shield device for a single user. It attempts to block any high-speed projectiles or ranged energy attacks, but is ineffective against melee attacks and close-range shots, and also prevents the wearer from firing ranged shots. -->
+  <Apparel_PersonalShieldTypeB.description>A high-quality energy shield device for a single user. It attempts to block any high-speed projectiles or ranged energy attacks, but is ineffective against melee attacks and close-range shots, and also prevents the wearer from firing ranged shots.</Apparel_PersonalShieldTypeB.description>
+  <!-- EN: Shield Belt (Epic) -->
+  <Apparel_PersonalShieldTypeC.label>Shield Belt (Epic)</Apparel_PersonalShieldTypeC.label>
+  <!-- EN: An epic-tier energy shield device for a single user. It attempts to block any high-speed projectiles or ranged energy attacks, but is ineffective against melee attacks and close-range shots, and also prevents the wearer from firing ranged shots. -->
+  <Apparel_PersonalShieldTypeC.description>An epic-tier energy shield device for a single user. It attempts to block any high-speed projectiles or ranged energy attacks, but is ineffective against melee attacks and close-range shots, and also prevents the wearer from firing ranged shots.</Apparel_PersonalShieldTypeC.description>
+  <!-- EN: Shield Belt (Legendary) -->
+  <Apparel_PersonalShieldTypeD.label>Shield Belt (Legendary)</Apparel_PersonalShieldTypeD.label>
+  <!-- EN: A legendary-tier energy shield device for a single user. It attempts to block any high-speed projectiles or ranged energy attacks, but is ineffective against melee attacks and close-range shots, and also prevents the user from firing ranged shots. -->
+  <Apparel_PersonalShieldTypeD.description>A legendary-tier energy shield device for a single user. It attempts to block any high-speed projectiles or ranged energy attacks, but is ineffective against melee attacks and close-range shots, and also prevents the user from firing ranged shots.</Apparel_PersonalShieldTypeD.description>
 </LanguageData>

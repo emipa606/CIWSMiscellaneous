@@ -9,4 +9,6 @@
   <Morphine.ingestible.ingestCommandString>取 {0}</Morphine.ingestible.ingestCommandString>
   <!-- EN: Taking {0}. -->
   <Morphine.ingestible.ingestReportString>以{0}.</Morphine.ingestible.ingestReportString>
+  <!-- EN: Morphine -->
+  <!-- EN: Morphine. -->
 </LanguageData>
